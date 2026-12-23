@@ -1,6 +1,6 @@
 cask "jaugeai" do
-  version "0.5.31"
-  sha256 "fa4bdfb159b414900a859ef0f14e907bb4719e248a952c95c9d79157a6ca1893"
+  version "0.5.32"
+  sha256 "b4acdba04a3abfb27067ffd2684ad0820f395c2882b8b0689e05ea715ca457d8"
 
   url "https://github.com/BenjaminSanchezPaper34/aijauge-releases/releases/download/v#{version}/JaugeAI-#{version}.dmg"
   name "JaugeAI"
